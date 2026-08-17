@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Simple monitor glyph in the accent orange, centered in the safe zone -->
+    <path
+        android:fillColor="#FF9F1C"
+        android:pathData="M30,34 H78 A6,6 0 0 1 84,40 V66 A6,6 0 0 1 78,72 H30 A6,6 0 0 1 24,66 V40 A6,6 0 0 1 30,34 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M34,40 H74 V62 H34 Z" />
+    <path
+        android:fillColor="#FF9F1C"
+        android:pathData="M46,74 H62 V80 H46 Z" />
+    <path
+        android:fillColor="#FF9F1C"
+        android:pathData="M38,80 H70 A2,2 0 0 1 72,82 V84 A2,2 0 0 1 70,86 H38 A2,2 0 0 1 36,84 V82 A2,2 0 0 1 38,80 Z" />
+</vector>
